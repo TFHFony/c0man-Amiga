@@ -1,6 +1,6 @@
 # C0MAN (Amiga)
 
-A native Amiga 500 port of [C0MAN](https://github.com/TFHFony/c0man), a
+A native Amiga port of [C0MAN](https://github.com/TFHFony/c0man), a
 Pac-Man-style game originally written for unexpanded MSX1. Same maze,
 same green-on-black look, same simple bleeps — just running on 68000
 silicon instead of a Z80.
