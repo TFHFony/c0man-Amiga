@@ -5,7 +5,7 @@ Pac-Man-style game originally written for unexpanded MSX1. Same maze,
 same green-on-black look, same simple bleeps — just running on 68000
 silicon instead of a Z80.
 
-▶ **[Play it online](https://www.file-hunter.com/AMIGA/#c0man)** | **[Download](https://www.file-hunter.com/AMIGA/db/AMIGA/games/c0man-amiga.adf)**
+▶ **[Play it online](https://www.file-hunter.com/AMIGA/#c0man)** | **[Download](https://www.file-hunter.com/AMIGA/db/AMIGA/games/c0man.adf)**
 
 The whole thing ships as a single **880KB floppy image that boots
 itself**. There's no AmigaDOS on the disk at all — no filesystem, no
