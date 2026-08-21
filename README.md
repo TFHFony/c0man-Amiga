@@ -5,6 +5,8 @@ Pac-Man-style game originally written for unexpanded MSX1. Same maze,
 same green-on-black look, same simple bleeps — just running on 68000
 silicon instead of a Z80.
 
+▶ **[Play it online](https://www.file-hunter.com/AMIGA/#c0man)**
+
 The whole thing ships as a single **880KB floppy image that boots
 itself**. There's no AmigaDOS on the disk at all — no filesystem, no
 Workbench, no root block. It's a hand-written boot sector that talks
@@ -16,7 +18,7 @@ sectors, the same way most original Amiga floppy games booted. Drop
 
 | Maze | Ghosts loose | Name entry |
 |---|---|---|
-| ![Maze](docs/screenshots/maze-fony.png) | ![Ghosts](docs/screenshots/maze-ghosts.png) | ![Name entry](docs/screenshots/name-entry.png) |
+| ![Maze](docs/screenshots/maze-fony.png) | ![Ghosts](docs/screenshots/maze-ghosts.png)
 
 ## The short version of how this happened
 
