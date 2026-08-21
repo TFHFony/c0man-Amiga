@@ -16,9 +16,9 @@ sectors, the same way most original Amiga floppy games booted. Drop
 
 ## Screenshots
 
-| Maze | Ghosts loose | Name entry |
-|---|---|---|
-| ![Maze](docs/screenshots/maze-fony.png) | ![Ghosts](docs/screenshots/maze-ghosts.png)
+| Maze | Ghosts loose |
+|---|---|
+| ![Maze](docs/screenshots/maze-fony.png) | ![Ghosts](docs/screenshots/maze-ghosts.png) |
 
 ## The short version of how this happened
 
