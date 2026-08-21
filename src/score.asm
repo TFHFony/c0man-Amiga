@@ -83,7 +83,19 @@ NEXT_LEVEL:
 ; ---- LOSE_LIFE: -1 life, plays the life-lost/game-over bleep. Full
 ; GS_DYING/GS_GAMEOVER game-state transitions are wired up in Phase 8's
 ; main.asm - this already tracks lives/HUD/sound correctly on its own.
+;
+; GHOST_UPDATE_ALL runs all 4 ghosts every GS_PLAYING frame with no
+; re-check in between, so if two ghosts land on the player's cell in
+; the same frame this gets called twice before GAME_STATE's first
+; change is seen by anything else. Without this guard, the second call
+; DEC's an already-zero LIVES past 0 (byte underflow to 255) and its
+; GS_DYING write clobbers the GS_GAMEOVER the first call just set -
+; the game silently un-ends and "255 lives" reads as infinite. Bailing
+; out here whenever we're not still GS_PLAYING makes only the first
+; hit per life-cycle count. ------------------------------------------
 LOSE_LIFE:
+        cmp.b   #GS_PLAYING,GAME_STATE
+        bne     .already
         move.b  LIVES,d2
         subq.b  #1,d2
         move.b  d2,LIVES
@@ -100,6 +112,8 @@ LOSE_LIFE:
         move.b  #SND_LIFE,d2
         bsr     SOUND_PLAY
         move.b  #GS_DYING,GAME_STATE
+        rts
+.already:
         rts
 
 ; ---- ADD_SCORE_BCD: d0.w = packed BCD value to add (low byte = low
