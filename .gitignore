@@ -1,0 +1,22 @@
+# Third-party toolchain and copyrighted firmware - not ours to redistribute.
+# Get vasm/FS-UAE yourself and drop your own legally-obtained Kickstart
+# ROMs next to this repo; see README for exact versions/paths used.
+/Tools/
+*.rom
+
+# Scratch/debug files from development (milestone test harnesses, raw
+# vasm object dumps, the full desktop screenshot dump used while
+# debugging - only the curated ones under docs/screenshots are kept).
+a.out
+build/*_test*
+build/test.*
+build/leatest.*
+build/screenshot*.png
+build/*.asm
+
+# Milestone proof-of-concept harnesses from early phases - superseded
+# by the real bootblock.asm/main.asm, kept locally only.
+src/main_test*.asm
+src/main_diag.asm
+src/bootblock_test1.asm
+src/payload_test1.asm
